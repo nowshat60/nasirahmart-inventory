@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "deals": "Deals",
+    "gift_cards": "Gift Cards",
+    "sell": "Sell",
+    "services": "Services",
+    "support": "Support",
+    "search_placeholder": "Search premium products...",
+    "deliver_to": "Deliver to",
+    "account": "Account",
+    "returns": "Returns",
+    "orders": "Orders",
+    "cart": "Cart",
+    "all_categories": "All Categories"
+  },
+  "hero": {
+    "title": "Premium Curated Products",
+    "subtitle": "Experience the next generation of e-commerce with our minimalist design and high-quality selection.",
+    "shop_now": "Shop Now"
+  },
+  "banners": {
+    "winter": {
+      "title": "Premium Winter Collection",
+      "subtitle": "Stay warm and stylish with our latest arrivals.",
+      "cta": "Shop Now"
+    },
+    "tech": {
+      "title": "Exclusive Tech Gadgets",
+      "subtitle": "Upgrade your lifestyle with cutting-edge technology.",
+      "cta": "Discover More"
+    },
+    "home": {
+      "title": "Modern Home Decor",
+      "subtitle": "Transform your living space with minimalist designs.",
+      "cta": "Explore Collection"
+    }
+  }
+}

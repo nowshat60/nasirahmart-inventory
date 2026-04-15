@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "deals": "Ofertas",
+    "gift_cards": "Tarjetas de Regalo",
+    "sell": "Vender",
+    "services": "Servicios",
+    "support": "Soporte",
+    "search_placeholder": "Buscar productos premium...",
+    "deliver_to": "Enviar a",
+    "account": "Cuenta",
+    "returns": "Devoluciones",
+    "orders": "Pedidos",
+    "cart": "Carrito",
+    "all_categories": "Todas las Categorías"
+  },
+  "hero": {
+    "title": "Productos Premium Curados",
+    "subtitle": "Experimente la próxima generación de comercio electrónico con nuestro diseño minimalista y selección de alta calidad.",
+    "shop_now": "Comprar Ahora"
+  },
+  "banners": {
+    "winter": {
+      "title": "Colección de Invierno Premium",
+      "subtitle": "Mantente abrigado y con estilo con nuestras últimas novedades.",
+      "cta": "Comprar Ahora"
+    },
+    "tech": {
+      "title": "Gadgets Tecnológicos Exclusivos",
+      "subtitle": "Mejora tu estilo de vida con tecnología de vanguardia.",
+      "cta": "Descubrir Más"
+    },
+    "home": {
+      "title": "Decoración de Hogar Moderna",
+      "subtitle": "Transforma tu espacio vital con diseños minimalistas.",
+      "cta": "Explorar Colección"
+    }
+  }
+}
